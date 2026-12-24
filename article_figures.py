@@ -28,9 +28,9 @@ for ax, n in zip(axes, (3000, 10000)):
             ax.annotate(f'alpha {a}', (100 * r.share_sel.iloc[0], 100 * r.wrong.iloc[0]), textcoords='offset points',
                         xytext=(6, -12), fontsize=8, color=GREY)
     ax.set_xscale('log')
-    ax.set_xlim(0.15, 25)
-    ax.set_xticks([0.2, 0.5, 1, 2, 5, 10, 20])
-    ax.set_xticklabels(['0.2', '0.5', '1', '2', '5', '10', '20'])
+    ax.set_xlim(0.1, 25)
+    ax.set_xticks([0.1, 0.2, 0.5, 1, 2, 5, 10, 20])
+    ax.set_xticklabels(['0.1', '0.2', '0.5', '1', '2', '5', '10', '20'])
     ax.set_title(f'n = {n:,} observed accounts', loc='left', fontsize=10, color=INK)
     ax.set_xlabel('accounts selected, % of the held-out accounts (log scale)', fontsize=9, color=GREY)
     ax.grid(color=GRID, lw=.8)
