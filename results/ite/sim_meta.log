@@ -1,0 +1,27 @@
+n=1000 rep 10/100 elapsed 54s
+n=1000 rep 20/100 elapsed 109s
+n=1000 rep 30/100 elapsed 163s
+n=1000 rep 40/100 elapsed 217s
+n=1000 rep 50/100 elapsed 271s
+n=1000 rep 60/100 elapsed 324s
+n=1000 rep 70/100 elapsed 377s
+n=1000 rep 80/100 elapsed 430s
+n=1000 rep 90/100 elapsed 484s
+n=1000 rep 100/100 elapsed 537s
+n=3000 rep 10/100 elapsed 621s
+n=3000 rep 20/100 elapsed 704s
+n=3000 rep 30/100 elapsed 785s
+n=3000 rep 40/100 elapsed 869s
+n=3000 rep 50/100 elapsed 953s
+n=3000 rep 60/100 elapsed 1038s
+n=3000 rep 70/100 elapsed 1122s
+n=3000 rep 80/100 elapsed 1206s
+n=3000 rep 90/100 elapsed 1291s
+n=3000 rep 100/100 elapsed 1376s
+n=10000 rep 10/60 elapsed 1518s
+n=10000 rep 20/60 elapsed 1661s
+n=10000 rep 30/60 elapsed 1803s
+n=10000 rep 40/60 elapsed 1945s
+n=10000 rep 50/60 elapsed 2092s
+n=10000 rep 60/60 elapsed 2234s
+done results/ite/sim_meta.csv

@@ -1,0 +1,4 @@
+mean interval width 20.97 dollars; users with lo > 0: 0.011, hi < 0: 0.009
+intervals without 0: 0.020; the ITE is nonzero for at most 0.015 of users
+of 173 users whose interval excludes 0, 172 spent nothing in the arm we observed
+of those, 74 have a sign of effect that the observed outcome rules out; users scored: 8539, alpha 0.1
