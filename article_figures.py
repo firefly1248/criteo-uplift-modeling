@@ -1,4 +1,5 @@
 """Figure and table numbers for the article, straight from results/ite/sim_meta_fixed_alpha.csv (reg, raw)."""
+import os
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -43,6 +44,7 @@ axes[0].set_ylim(0, 32)
 h, l = axes[1].get_legend_handles_labels()
 fig.legend(h, l, loc='lower center', ncol=3, frameon=False, fontsize=8.5, labelcolor=INK)
 fig.tight_layout(rect=(0, .13, 1, 1))
+os.makedirs('article', exist_ok=True)
 fig.savefig('article/fig_wrong_vs_selected.png', dpi=200, facecolor='white')
 
 # table: alpha 0.2 (alpha / 2 = 10%), reg, raw
