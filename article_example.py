@@ -42,3 +42,6 @@ yt, tt = y[test], t[test]
 impossible = ((lo > 0) & (tt == 1) & (yt == 0)) | ((hi < 0) & (tt == 0) & (yt == 0))
 print(f'of {out.sum()} users whose interval excludes 0, {(y[test][out] == 0).sum()} spent nothing in the arm we observed')
 print(f'of those, {impossible.sum()} have a sign of effect that the observed outcome rules out; users scored: {len(test)}, alpha {ALPHA}')
+print(f'lo > 0: {(lo > 0).sum()}, of which ruled out {((lo > 0) & impossible).sum()}; '
+      f'hi < 0: {(hi < 0).sum()}, of which ruled out {((hi < 0) & impossible).sum()}')
+print(f'share who spent: treated {(y[t == 1] > 0).mean():.2%}, control {(y[t == 0] > 0).mean():.2%}')
